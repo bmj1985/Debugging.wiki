@@ -1,1 +1,1 @@
-// Debugging Log //
+<h1>Debugging Log</h1>
